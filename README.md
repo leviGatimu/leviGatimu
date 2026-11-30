@@ -7,7 +7,7 @@
 
 <br/><br/>
 
-<a href="https://levigatimu.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=818CF8"/></a>
+<a href="https://levigatimu.com"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=818CF8"/></a>
 <a href="https://www.linkedin.com/in/levi-gatimu-a0277836b"><img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=818CF8"/></a>
 <a href="mailto:getmorelev@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=818CF8"/></a>
 <a href="https://github.com/leviGatimu?tab=repositories"><img src="https://img.shields.io/badge/Repos-111827?style=for-the-badge&logo=github&logoColor=818CF8"/></a>
