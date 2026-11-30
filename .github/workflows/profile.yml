@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "0 0 * * *"   # every day at midnight UTC
   workflow_dispatch:       # lets you run it manually from the Actions tab
+  push:
+    branches: [main]
+    paths-ignore: ["profile-3d-contrib/**"]
 
 permissions:
   contents: write
